@@ -1,0 +1,107 @@
+ 
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;}
+
+
+/* Header */
+.header {
+    background-color: black;      
+    display: flex;               
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;}
+.logo {
+    color: orange;
+    font-size: 24px;
+    margin: 0;}
+.nav {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;}
+.nav li a {
+    color: white;   
+    font-size: 20px;}
+.nav li a:hover {
+    color: orange;}
+    .main{background-color: gray;padding: 50px;}
+.main h1{text-align: center;font-size: 40px;}
+.main p{text-align: center;font-size: 25px;}
+.button{color: white;background-color: orange;
+font-size: 30px;}
+
+
+.option1,
+.option2,
+.option3 {
+    background-color: gray;
+    color: white;
+    padding: 10px 20px 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin: 5px auto 0;
+    flex: 1;
+    padding: 10px;
+    max-width: 1000px;
+    width: 100%;}
+
+    .p{color: white;
+    text-transform: capitalize;text-decoration: solid;}
+    .para2{background-color: black;
+    color: white;
+height: 70px;}
+div .para3{color: white;
+background-color: black;}
+.aboutpage{color: white;
+background-color: black;
+text-align: center;
+}
+.aboutpage{padding: 50px;margin: 0px;}
+.aboutpage h3{padding : 0px;
+margin: 20px;text-align: left;
+font-size: 50px;display: block;}
+.aboutpage p{font-size: xx-large;}
+.portfolio{background-color: gray;
+font-size: 40px;color: white;}
+.img{width: 300px;height: 400px;}
+.img2{width: 400px;height: 400px;}
+.img3{width: 400px;height: 400px;}
+.img4{width: 300px;height: 400px;}
+
+.last{background-color: black;
+color: white;}
+.last h1{text-align: left;}
+.name{font-size: 20px;}
+.email{font-size: 20px;}
+.boxin{background-color: gray;
+}
+.sendmsg{font-size: 10px;background-color: orange;color: white;
+font-size: xx-large;
+}
+
+
+
+
+     
+    
+    
+   
+   
+
+    
+    
+   
+    
+   
+
+
