@@ -21,6 +21,12 @@ body {
     gap: 25px;
     margin: 0;
     padding: 0;}
+ .hamburger{
+    display: none;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+ }   
 .nav li a {
     color: white;   
     font-size: 20px;}
@@ -87,6 +93,33 @@ color: white;}
 }
 .sendmsg{font-size: 10px;background-color: orange;color: white;
 font-size: xx-large;
+}
+@media(max-width:770px)
+{
+.nav{
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    padding: 20px 0;
+  }
+
+  .nav li{
+    text-align: center;
+  }
+
+  /* hamburger show */
+  .hamburger{
+    display: block;
+  }
+
+  /* click par nav show */
+  #menu-toggle:checked ~ .nav{
+    display: flex;
+  }
 }
 
 
